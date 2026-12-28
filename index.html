@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#181818">
+<title>Barang worth it di 2026 | @coffelattejjj</title>
+<meta name="description" content="Barang yang menurutku worth it di 2026: barang cewek, cowok, rumah, dan random serbaguna.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#fff1e3;font:16px/1.45 "Segoe UI",system-ui,sans-serif;background:#181818 radial-gradient(#2b2a29 1px,transparent 1.5px) 0 0/22px 22px}
+main{max-width:632px;margin:0 auto;padding:28px 24px;background:#241e1a;border:1px solid #57442f;border-radius:32px}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid #ffb4a0;outline-offset:3px}
+svg{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.akun{display:inline-flex;align-items:center;gap:12px;font-weight:700}
+.akun i{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:#fff1e3;color:#241e1a}
+.akun svg{width:32px;height:32px}
+h1{margin:24px 0;font:400 clamp(31px,8.4vw,44px)/1.08 Georgia,"Times New Roman",serif;letter-spacing:-.02em;text-wrap:balance}
+h1 em{color:#ffb4a0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cewe{--bg:#4a2e2b;--fg:#ffd3c8}.rumah{--bg:#2c4033;--fg:#cdeccb}.cowo{--bg:#293a45;--fg:#cbe7f8}.random{--bg:#47381f;--fg:#ffdf96}
+.kotak{position:relative;display:block;padding:18px 16px;border-radius:24px;background:var(--bg);color:var(--fg);transition:transform .15s}
+.kotak:active,.barang:active,.pilihan:active{transform:scale(.98)}
+.kotak svg{display:block;width:66px;height:66px;margin-bottom:16px}
+.kotak b{display:block;font-size:19px;line-height:1.25}
+.kotak small{display:block;margin-top:4px;font-size:15px}
+.panah{position:absolute;top:16px;right:18px;font-size:20px;line-height:1}
+.pilihan{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:76px;padding:16px 20px;margin-bottom:12px;border-radius:22px;background:var(--bg);color:var(--fg);font-size:19px;font-weight:700}
+.pilihan small{font-size:15px;font-weight:400}
+.sorot{display:flex;align-items:center;gap:14px;margin-top:18px;padding:16px 18px;border-radius:22px;background:#fff1e3;color:#241e1a;font-size:18px;font-weight:600}
+.sorot span{flex:1}
+.sorot small{display:block;font-size:14px;font-weight:400;color:#6a5342}
+.sorot img{width:60px;height:60px;object-fit:cover;border-radius:12px}
+.barang{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:var(--bg);color:var(--fg)}
+.foto{display:grid;place-items:center;aspect-ratio:1;background:rgba(0,0,0,.2);overflow:hidden}
+.foto svg{width:42%;height:42%}
+.foto img{width:100%;height:100%;object-fit:cover}
+.isi{display:flex;flex-direction:column;flex:1;padding:14px 16px 16px;font-weight:600}
+.isi small{font-weight:400;font-size:14px;margin-top:2px}
+.isi b{font-size:19px;color:#fff1e3;margin-top:4px}
+.isi u{margin-top:auto;padding-top:12px;font-size:14px;text-decoration:none}
+.balik{display:inline-block;padding:10px 0;margin-top:12px;color:#ffb4a0;font-weight:600}
+.balik+h1{margin-top:8px}
+footer{margin-top:22px;font-size:14px;color:#d3b9a5}
+@media(min-width:680px){main{margin:28px auto}}
+@media(max-width:420px){main{padding:22px 16px}.kotak{padding:16px 14px}.kotak svg{width:54px;height:54px}.kotak b{font-size:17px}.kotak small{font-size:14px}}
+</style>
+</head>
+<body>
+<main>
+<a class="akun" href="https://www.threads.com/@coffelattejjj"><i><svg viewBox="0 0 32 32"><path d="M6 13h17v5a7 7 0 0 1-7 7h-3a7 7 0 0 1-7-7zM23 14h2a3 3 0 0 1 0 7h-2.500M5 29h20M11 9c-2-2 1-3 0-5M17 9c-2-2 1-3 0-5"/></svg></i>@coffelattejjj</a>
+<div id="app"></div>
+<footer>Link afiliasi Shopee. Aku bisa dapat komisi dari pembelian lewat link di sini. Harga bisa berubah, cek yang terbaru di Shopee.</footer>
+</main>
+
+<script>
+/* ===== EDIT DI SINI =====
+   Tambah barang: copy satu baris, ganti isinya.
+   harga dan foto boleh dikosongin. foto = nama file yang di-upload ke GitHub, atau link gambar.
+   di = "kategori/Subkategori", boleh lebih dari satu. Subkategori baru muncul otomatis.
+   Kategori: cewe, cowo, rumah, random.
+   favorit: true = tampil di halaman depan. */
+const BARANG = [
+  {nama:"Korek kuping kamera", ket:"Udah aku pakai 1 tahun lebih", harga:"Rp180.000", foto:"", link:"https://s.shopee.co.id/AUwhNbHcX3", di:["random/Perawatan"], favorit:true},
+  {nama:"Kaos oversize 1", harga:"", foto:"", link:"https://s.shopee.co.id/4VfUDz36Js", di:["cowo/Baju","cewe/Baju"]},
+  {nama:"Kaos oversize 2", harga:"", foto:"", link:"https://s.shopee.co.id/2VuPqgatew", di:["cowo/Baju","cewe/Baju"]},
+  {nama:"Kaos distro cowo", harga:"", foto:"", link:"https://s.shopee.co.id/70MpCeeMg5", di:["cowo/Baju"]},
+  {nama:"Sweatpants", harga:"", foto:"", link:"https://s.shopee.co.id/qmBrMW2Mj", di:["cowo/Celana"]},
+  {nama:"Celana pendek unisex dingin", harga:"", foto:"", link:"https://s.shopee.co.id/5qArolGTwM", di:["cowo/Celana","cewe/Celana"]},
+  {nama:"Paket rambut + styling cowo", harga:"", foto:"", link:"https://s.shopee.co.id/1LiSSt9Hfv", di:["cowo/Rambut"]},
+  {nama:"Paket perawatan rambut", harga:"", foto:"", link:"https://s.shopee.co.id/4B2dq2WDZf", di:["cewe/Rambut"]},
+  {nama:"Kipas angin digital", harga:"", foto:"", link:"https://s.shopee.co.id/20y9FF3Oly", di:["rumah/Elektronik"]},
+  {nama:"Gantungan baju estetik", harga:"", foto:"", link:"https://s.shopee.co.id/AAJqysN1UH", di:["rumah/Perlengkapan"]},
+  {nama:"Odol Usmile", harga:"", foto:"", link:"https://s.shopee.co.id/5AvB1lUtYB", di:["rumah/Perlengkapan"]},
+  {nama:"Jas hujan Kangaroo", harga:"", foto:"", link:"https://s.shopee.co.id/7fcVzbehst", di:["random/Hujan & darurat"]},
+  {nama:"Perlengkapan darurat", harga:"", foto:"", link:"https://s.shopee.co.id/7Kzfbbr1Yt", di:["random/Hujan & darurat"]},
+  {nama:"Snack rendah gula 1", harga:"", foto:"", link:"https://s.shopee.co.id/A00QmHPMOH", di:["random/Snack & vitamin"]},
+  {nama:"Snack rendah gula 2", harga:"", foto:"", link:"https://s.shopee.co.id/5frRceGwZU", di:["random/Snack & vitamin"]},
+  {nama:"Vitamin", harga:"", foto:"", link:"https://s.shopee.co.id/gSlfD18Mk", di:["random/Snack & vitamin"]}
+];
+const KATEGORI = {
+  cewe:   {nama:"Barang cewek", ket:"Baju, celana & rambut"},
+  rumah:  {nama:"Barang rumah", ket:"Kipas & perlengkapan"},
+  cowo:   {nama:"Barang cowok", ket:"Kaos, celana & styling"},
+  random: {nama:"Random & serbaguna", ket:"Camilan, jas hujan & lainnya"}
+};
+/* ===== BATAS EDIT ===== */
+
+const GAMBAR = {
+  cewe:'<path d="M10 25h44l5 33H5zM8 34c14 9 34 9 48 0M28 37h8v8h-8zM21 31V17a11 11 0 0 1 21-4M42 31V23M53 5v13M46.500 11.500h13"/>',
+  rumah:'<path d="M4 31 32 7l28 24M11 26v32h42V26M43 16V9h8v14M27 58V39h12v19M18 30h8v8h-8z"/>',
+  cowo:'<path d="M22 8 4 19l7 14 7-3v27h28V30l7 3 7-14L42 8c-3 8-17 8-20 0zM18 51h28M35 28h9v6l-4.500 4-4.500-4z"/>',
+  random:'<path d="M28 9c2 15 7 20 21 23-14 3-19 8-21 23C26 40 21 35 7 32c14-3 19-8 21-23zM53 5v16M45 13h16M10 44v12M4 50h12"/>'
+};
+const ikon = k => `<svg viewBox="0 0 64 64" aria-hidden="true">${GAMBAR[k]}</svg>`;
+const app = document.getElementById("app");
+const keluar = b => `href="${b.link}" target="_blank" rel="sponsored noopener"`;
+const produk = (b, k) => `<a class="barang ${k}" ${keluar(b)}><span class="foto">${b.foto ? `<img src="${b.foto}" alt="" loading="lazy" data-k="${k}">` : ikon(k)}</span><span class="isi">${b.nama}${b.ket ? `<small>${b.ket}</small>` : ""}${b.harga ? `<b>${b.harga}</b>` : ""}<u>Lihat di Shopee ↗</u></span></a>`;
+
+function tampil() {
+  const [k, sub] = location.hash.slice(1).split("/").map(decodeURIComponent);
+  const kat = KATEGORI[k];
+  if (!kat) {
+    app.innerHTML = '<h1>Barang yang menurutku <em>worth it</em> di 2026</h1><div class="grid">' +
+      Object.entries(KATEGORI).map(([id, x]) => `<a class="kotak ${id}" href="#${id}">${ikon(id)}<span class="panah">↗</span><b>${x.nama}</b><small>${x.ket}</small></a>`).join("") + "</div>" +
+      BARANG.filter(b => b.favorit).map(b => `<a class="sorot" ${keluar(b)}>${b.foto ? `<img src="${b.foto}" alt="">` : ""}<span>${b.nama}<small>${[b.ket, b.harga].filter(Boolean).join(", ")}</small></span>↗</a>`).join("");
+  } else if (!sub) {
+    const subs = [...new Set(BARANG.flatMap(b => b.di).filter(d => d.startsWith(k + "/")))];
+    app.innerHTML = `<div></div><a class="balik" href="#">← Semua kategori</a><h1>${kat.nama}</h1>` +
+      subs.map(d => `<a class="pilihan ${k}" href="#${k}/${encodeURIComponent(d.split("/")[1])}">${d.split("/")[1]}<small>${BARANG.filter(b => b.di.includes(d)).length} barang</small></a>`).join("");
+  } else {
+    app.innerHTML = `<div></div><a class="balik" href="#${k}">← ${kat.nama}</a><h1></h1><div class="grid">` +
+      BARANG.filter(b => b.di.includes(k + "/" + sub)).map(b => produk(b, k)).join("") + "</div>";
+    app.querySelector("h1").textContent = sub;
+  }
+  app.querySelectorAll("img[data-k]").forEach(i => i.onerror = () => i.outerHTML = ikon(i.dataset.k));
+  scrollTo(0, 0);
+}
+addEventListener("hashchange", tampil);
+tampil();
+</script>
+</body>
+</html>
