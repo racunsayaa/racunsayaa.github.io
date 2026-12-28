@@ -69,6 +69,13 @@ const BARANG = [
   {nama:"Afd Sweatpants Loose Baggy Fleece", harga:"Mulai Rp103.350", foto:"id-11134207-81ztc-mtbr7nthoop58d", link:"https://s.shopee.co.id/qmBrMW2Mj", di:["cowo/Celana"]},
   {nama:"Nosile Cool Feelin Short Pants", harga:"Mulai Rp47.499", foto:"id-11134207-7rasm-m1pncogauusf2f", link:"https://s.shopee.co.id/5qArolGTwM", di:["cowo/Celana"]},
   {nama:"Cave Natural Hair Powder 10gr", harga:"Mulai Rp99.000", foto:"id-11134207-81zto-mx48efeem6fn3f", link:"https://s.shopee.co.id/1LiSSt9Hfv", di:["cowo/Rambut"]},
+  {nama:"Sinctaro Kaos Oversize Hijab Style", harga:"Mulai Rp55.180", foto:"id-11134207-7ra0r-mbuvj8zl5t1z5d", link:"https://s.shopee.co.id/6VQYnGdQYu", di:["cewe/Baju"]},
+  {nama:"Zalmore Women Oneck T-Shirt Basic", harga:"Mulai Rp64.600", foto:"id-11134207-81ztj-mvoeqbv304y1c7", link:"https://s.shopee.co.id/7pvwNhvAOG", di:["cewe/Baju"]},
+  {nama:"Tanktop Wanita Tali Lebar Jumbo", harga:"Mulai Rp17.800", foto:"dadca34b3c5dadf536a9ceeb804ef03e", link:"https://s.shopee.co.id/1W1sq4eAxG", di:["cewe/Baju"]},
+  {nama:"Dress Mola Babydoll", harga:"Mulai Rp41.700", foto:"5dff076f857b9f452437d378da9de1da", link:"https://s.shopee.co.id/6fjyza2IVj", di:["cewe/Dress"]},
+  {nama:"Piyama Wanita Setelan CP Motif", harga:"Mulai Rp40.555", foto:"id-11134207-81ztq-mumu2fblvdogb6", link:"https://s.shopee.co.id/AAJrA0gaPq", di:["cewe/Baju tidur"]},
+  {nama:"Hanalisa Piyama One Set Rayon", harga:"Mulai Rp105.999", foto:"id-11134207-822wu-mmqqv7rqsd8j64", link:"https://s.shopee.co.id/AKdHMJG2Dd", di:["cewe/Baju tidur"]},
+  {nama:"Legging Panjang Spandex Premium", harga:"Mulai Rp19.600", foto:"5ad6f4992f90c6211fb0c7ffa793a8cd", link:"https://s.shopee.co.id/AAJr9zv5Eh", di:["cewe/Celana"]},
   {nama:"Moicare Hair Treatment Shampoo", harga:"Rp69.999", foto:"id-11134207-81ztp-mtuctuq2uw3u62", link:"https://s.shopee.co.id/4B2dq2WDZf", di:["cewe/Rambut"]},
   {nama:"Goojodoq Kipas Turbo Digital", harga:"Mulai Rp89.900", foto:"id-11134207-81ztk-musono6waz2951", link:"https://s.shopee.co.id/20y9FF3Oly", di:["rumah/Elektronik"]},
   {nama:"Gantungan Baju Berdiri Minimalis", ket:"Harga pakai voucher", harga:"Rp104.000", foto:"id-11134207-81ztl-mrflpso8apl1de", link:"https://s.shopee.co.id/AAJqysN1UH", di:["rumah/Perlengkapan"]},
@@ -80,7 +87,7 @@ const BARANG = [
   {nama:"Blackmores Calcimag Multi", harga:"Mulai Rp139.900", foto:"id-11134207-82251-mjy64ide9gxs56", link:"https://s.shopee.co.id/W9LdXCkW2", di:["random/Makanan & vitamin"]}
 ];
 const KATEGORI = {
-  cewe:   {nama:"Barang cewek", ket:"Perawatan rambut", ajakan:"Link affiliate barang cewek pilihan. Awas, niatnya liat-liat, ujungnya checkout."},
+  cewe:   {nama:"Barang cewek", ket:"Baju, dress, celana & rambut", ajakan:"Link affiliate barang cewek pilihan. Awas, niatnya liat-liat, ujungnya checkout."},
   rumah:  {nama:"Barang rumah", ket:"Kipas & perlengkapan", ajakan:"Link affiliate barang rumah pilihan. Biar rumah makin nyaman, tinggal checkout."},
   cowo:   {nama:"Barang cowok", ket:"Kaos, celana & styling", ajakan:"Link affiliate barang cowok pilihan. Nggak usah pusing milih, tinggal checkout."},
   random: {nama:"Random & serbaguna", ket:"Camilan, jas hujan & lainnya", ajakan:"Link affiliate barang unik pilihan. Baru kerasa perlunya pas udah punya."}
@@ -96,7 +103,7 @@ const GAMBAR = {
 };
 const ikon = k => `<svg viewBox="0 0 64 64" aria-hidden="true">${GAMBAR[k]}</svg>`;
 const app = document.getElementById("app");
-BARANG.forEach(b => { if (/^[a-z]{2}-\d+-/.test(b.foto)) b.foto = "https://down-id.img.susercontent.com/file/" + b.foto + "@resize_w450_nl.webp"; });
+BARANG.forEach(b => { if (/^([a-z]{2}-\d+-|[0-9a-f]{32}$)/.test(b.foto)) b.foto = "https://down-id.img.susercontent.com/file/" + b.foto + "@resize_w450_nl.webp"; });
 const keluar = b => `href="${b.link}" target="_blank" rel="sponsored noopener"`;
 const produk = (b, k) => `<a class="barang ${k}" ${keluar(b)}><span class="foto">${b.foto ? `<img src="${b.foto}" alt="" loading="lazy" data-k="${k}">` : ikon(k)}</span><span class="isi">${b.nama}${b.ket ? `<small>${b.ket}</small>` : ""}${b.harga ? `<b>${b.harga}</b>` : ""}<u>Lihat di Shopee ↗</u></span></a>`;
 
