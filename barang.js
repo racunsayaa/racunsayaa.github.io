@@ -384,9 +384,9 @@ const BARANG = [
   {nama:"Blackmores Calcimag Multi", harga:"Mulai Rp139.900", foto:"id-11134207-82251-mjy64ide9gxs56", link:"https://s.shopee.co.id/W9LdXCkW2", di:["random/Makanan & vitamin"]}
 ];
 const KATEGORI = {
-  cewe:   {nama:"Barang cewek", ket:"Atasan, dress, celana & lainnya", ajakan:"Link affiliate barang cewek pilihan. Awas, niatnya liat-liat, ujungnya checkout."},
+  cewe:   {nama:"Barang wanita", ket:"Atasan, dress, celana & lainnya", ajakan:"Link affiliate barang wanita pilihan. Awas, niatnya liat-liat, ujungnya checkout."},
   rumah:  {nama:"Barang rumah", ket:"Kipas & perlengkapan", ajakan:"Link affiliate barang rumah pilihan. Biar rumah makin nyaman, tinggal checkout."},
-  cowo:   {nama:"Barang cowok", ket:"Kaos, celana & styling", ajakan:"Link affiliate barang cowok pilihan. Nggak usah pusing milih, tinggal checkout."},
+  cowo:   {nama:"Barang pria", ket:"Kaos, celana & styling", ajakan:"Link affiliate barang pria pilihan. Nggak usah pusing milih, tinggal checkout."},
   random: {nama:"Random & serbaguna", ket:"Camilan, jas hujan & lainnya", ajakan:"Link affiliate barang unik pilihan. Baru kerasa perlunya pas udah punya."}
 };
 const AJAKAN = "Link affiliate barang pilihan. Cek harga terbarunya di Shopee, hati-hati keracunan.";
