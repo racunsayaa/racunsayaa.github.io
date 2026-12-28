@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#181818">
-<title>Barang worth it di 2026 | @coffelattejjj</title>
-<meta name="description" content="Barang yang menurutku worth it di 2026: barang wanita, pria, rumah, dan random serbaguna.">
+<title>Racun Shopee yang beneran worth it | @coffelattejjj</title>
+<meta name="description" content="Racun Shopee yang beneran worth it: barang wanita, pria, rumah, dan random serbaguna.">
 <style>
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;color:#fff1e3;font:16px/1.45 "Segoe UI",system-ui,sans-serif;background:#120f0d;background-image:radial-gradient(900px 520px at 0% -5%,rgba(255,150,120,.28),transparent 65%),radial-gradient(760px 520px at 100% 25%,rgba(255,206,120,.16),transparent 65%),radial-gradient(900px 640px at 50% 105%,rgba(110,170,200,.16),transparent 65%);background-attachment:fixed}
@@ -84,7 +84,7 @@ function tampil() {
   document.getElementById("ajakan").textContent = kat ? kat.ajakan : AJAKAN;
   kotakCari.placeholder = kat ? "Cari di " + kat.nama + "..." : "Cari barang, misal: kaos oversize, tank top";
   if (!kat) {
-    app.innerHTML = '<h1>Barang yang menurutku <em>worth it</em> di 2026</h1><div class="grid">' +
+    app.innerHTML = '<h1>Racun Shopee yang beneran <em>worth it</em></h1><div class="grid">' +
       Object.entries(KATEGORI).map(([id, x]) => { const fotos = (x.sampul || []).map(n => (BARANG.find(b => b.nama === n) || {}).foto).filter(Boolean).concat(BARANG.filter(b => b.foto && b.di.some(d => d.startsWith(id + "/"))).map(b => b.foto)).filter((f, i, a) => a.indexOf(f) === i).slice(0, 3); return `<a class="kotak ${id}" href="#${id}">${fotos.length ? `<span class="kolase">${fotos.map(f => `<img src="${f}" alt="" onerror="this.style.visibility='hidden'">`).join("")}</span>` : ikon(id)}<span class="panah">↗</span><b>${x.nama}</b><small>${x.ket}</small></a>`; }).join("") + "</div>" +
       BARANG.filter(b => b.favorit).map(b => `<a class="sorot" ${keluar(b)}>${b.foto ? `<img src="${b.foto}" alt="">` : ""}<span>${b.nama}<small>${[b.ket, b.harga].filter(Boolean).join(", ")}</small></span>↗</a>`).join("");
   } else if (!sub) {
