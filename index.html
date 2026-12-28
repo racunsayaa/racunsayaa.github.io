@@ -19,7 +19,7 @@ svg{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-l
 h1{margin:24px 0;font:400 clamp(31px,8.4vw,44px)/1.08 Georgia,"Times New Roman",serif;letter-spacing:-.02em;text-wrap:balance}
 h1 em{color:#ffb4a0}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.cewe{--bg:#4a2e2b;--fg:#ffd3c8}.rumah{--bg:#2c4033;--fg:#cdeccb}.cowo{--bg:#293a45;--fg:#cbe7f8}.random{--bg:#47381f;--fg:#ffdf96}
+.cewe{--bg:#4a2e2b;--bg2:#74403f;--fg:#ffd3c8}.rumah{--bg:#2c4033;--bg2:#456a52;--fg:#cdeccb}.cowo{--bg:#293a45;--bg2:#3f5f78;--fg:#cbe7f8}.random{--bg:#47381f;--bg2:#715a2c;--fg:#ffdf96}
 .kotak{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:230px;padding:16px;border-radius:24px;overflow:hidden;background:var(--bg);color:var(--fg);transition:transform .15s;isolation:isolate}
 .kolase{position:absolute;inset:0;z-index:-2;display:grid;grid-template-columns:1.6fr 1fr;grid-template-rows:1fr 1fr;gap:3px;background:var(--bg)}
 .kolase img{width:100%;height:100%;object-fit:cover;display:block}
@@ -31,13 +31,21 @@ h1 em{color:#ffb4a0}
 .kotak b{display:block;font-size:19px;line-height:1.25}
 .kotak small{display:block;margin-top:4px;font-size:15px}
 .panah{position:absolute;top:16px;right:18px;font-size:20px;line-height:1}
-.pilihan{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:76px;padding:16px 20px;margin-bottom:12px;border-radius:22px;background:var(--bg);color:var(--fg);font-size:19px;font-weight:700}
-.pilihan small{font-size:15px;font-weight:400}
+.pilihan{display:flex;align-items:center;gap:16px;min-height:88px;padding:14px 16px 14px 18px;margin-bottom:12px;border-radius:22px;background:linear-gradient(115deg,var(--bg2),var(--bg) 72%);border:1px solid color-mix(in srgb,var(--fg) 14%,transparent);color:var(--fg);box-shadow:0 10px 26px rgba(0,0,0,.28);transition:transform .15s,border-color .15s}
+.pilihan:hover{border-color:color-mix(in srgb,var(--fg) 38%,transparent)}
+.tumpuk{display:flex;flex:none;width:130px;padding-left:4px}
+.tumpuk img{width:58px;height:58px;object-fit:cover;border-radius:15px;border:2px solid var(--bg);background:var(--bg);box-shadow:0 6px 14px rgba(0,0,0,.35)}
+.tumpuk img+img{margin-left:-24px}
+.tumpuk img:nth-child(1){transform:rotate(-7deg)}.tumpuk img:nth-child(2){transform:translateY(-3px);position:relative}.tumpuk img:nth-child(3){transform:rotate(7deg);position:relative}
+.info{flex:1;min-width:0}
+.info b{display:block;font-size:19px;line-height:1.25}
+.info small{display:block;margin-top:2px;font-size:14px;opacity:.82}
+.lanjut{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:color-mix(in srgb,var(--fg) 14%,transparent);font-size:22px;line-height:1}
 .sorot{display:flex;align-items:center;gap:14px;margin-top:18px;padding:16px 18px;border-radius:22px;background:#fff1e3;color:#241e1a;font-size:18px;font-weight:600}
 .sorot span{flex:1}
 .sorot small{display:block;font-size:14px;font-weight:400;color:#6a5342}
 .sorot img{width:60px;height:60px;object-fit:cover;border-radius:12px}
-.barang{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:var(--bg);color:var(--fg)}
+.barang{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:linear-gradient(170deg,var(--bg2),var(--bg) 55%);border:1px solid color-mix(in srgb,var(--fg) 12%,transparent);color:var(--fg);box-shadow:0 10px 26px rgba(0,0,0,.25)}
 .foto{display:grid;place-items:center;aspect-ratio:1;background:rgba(0,0,0,.2);overflow:hidden}
 .foto svg{width:42%;height:42%}
 .foto img{width:100%;height:100%;object-fit:cover}
@@ -52,7 +60,7 @@ h1 em{color:#ffb4a0}
 .kosong{color:#d3b9a5}
 footer{margin-top:22px;font-size:14px;color:#d3b9a5}
 @media(min-width:680px){main{margin:28px auto}}
-@media(max-width:420px){main{padding:22px 16px}.kotak{padding:14px 12px;min-height:200px}.kolase{grid-template-columns:1fr 1fr;grid-template-rows:1fr}.kolase img:first-child{grid-row:auto}.kolase img:nth-child(3){display:none}.kotak svg{width:54px;height:54px}.kotak b{font-size:17px}.kotak small{font-size:14px}}
+@media(max-width:420px){main{padding:22px 16px}.pilihan{gap:12px;padding:12px 14px 12px 14px;min-height:78px}.tumpuk{width:104px}.tumpuk img{width:48px;height:48px;border-radius:13px}.tumpuk img+img{margin-left:-22px}.info b{font-size:17px}.kotak{padding:14px 12px;min-height:200px}.kolase{grid-template-columns:1fr 1fr;grid-template-rows:1fr}.kolase img:first-child{grid-row:auto}.kolase img:nth-child(3){display:none}.kotak svg{width:54px;height:54px}.kotak b{font-size:17px}.kotak small{font-size:14px}}
 </style>
 </head>
 <body>
@@ -63,7 +71,7 @@ footer{margin-top:22px;font-size:14px;color:#d3b9a5}
 <footer id="ajakan"></footer>
 </main>
 
-<script src="barang.js?v=4"></script>
+<script src="barang.js?v=5"></script>
 <script>
 
 const GAMBAR = {
@@ -90,7 +98,7 @@ function tampil() {
   } else if (!sub) {
     const subs = [...new Set(BARANG.flatMap(b => b.di).filter(d => d.startsWith(k + "/")))];
     app.innerHTML = `<div></div><a class="balik" href="#">← Semua kategori</a><h1>${kat.nama}</h1>` +
-      subs.map(d => `<a class="pilihan ${k}" href="#${k}/${encodeURIComponent(d.split("/")[1])}">${d.split("/")[1]}<small>${BARANG.filter(b => b.di.includes(d)).length} barang</small></a>`).join("");
+      subs.map(d => { const isi = BARANG.filter(b => b.di.includes(d)); const f = isi.filter(b => b.foto).slice(0, 3); return `<a class="pilihan ${k}" href="#${k}/${encodeURIComponent(d.split("/")[1])}">${f.length ? `<span class="tumpuk">${f.map(b => `<img src="${b.foto}" alt="" onerror="this.style.display='none'">`).join("")}</span>` : ""}<span class="info"><b>${d.split("/")[1]}</b><small>${isi.length} barang</small></span><span class="lanjut">›</span></a>`; }).join("");
   } else {
     app.innerHTML = `<div></div><a class="balik" href="#${k}">← ${kat.nama}</a><h1></h1><div class="grid">` +
       BARANG.filter(b => b.di.includes(k + "/" + sub)).map(b => produk(b, k)).join("") + "</div>";
