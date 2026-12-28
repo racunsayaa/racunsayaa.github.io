@@ -116,6 +116,7 @@ function tampil() {
   const [k, sub] = location.hash.slice(1).split("/").map(decodeURIComponent);
   const kat = KATEGORI[k];
   document.getElementById("ajakan").textContent = kat ? kat.ajakan : AJAKAN;
+  kotakCari.placeholder = kat ? "Cari di " + kat.nama + "..." : "Cari barang, misal: kaos oversize, tank top";
   if (!kat) {
     app.innerHTML = '<h1>Barang yang menurutku <em>worth it</em> di 2026</h1><div class="grid">' +
       Object.entries(KATEGORI).map(([id, x]) => `<a class="kotak ${id}" href="#${id}">${ikon(id)}<span class="panah">↗</span><b>${x.nama}</b><small>${x.ket}</small></a>`).join("") + "</div>" +
@@ -137,14 +138,18 @@ const rapi = t => t.toLowerCase().replace(/[^a-z0-9]/g, "");
 function cari() {
   const kata = kotakCari.value.toLowerCase().split(/\s+/).map(rapi).filter(Boolean);
   if (!kata.length) return tampil();
+  const k = location.hash.slice(1).split("/").map(decodeURIComponent)[0];
+  const kat = KATEGORI[k];
   const hasil = BARANG.filter(b => {
+    if (kat && !b.di.some(d => d.startsWith(k + "/"))) return false;
     const isi = rapi([b.nama, b.tag || "", b.di.join(" "), ...b.di.map(d => KATEGORI[d.split("/")[0]].nama)].join(" "));
-    return kata.every(k => isi.includes(k));
+    return kata.every(x => isi.includes(x));
   });
-  app.innerHTML = '<h1>Hasil pencarian</h1>' + (hasil.length
-    ? '<div class="grid">' + hasil.map(b => produk(b, b.di[0].split("/")[0])).join("") + "</div>"
-    : '<p class="kosong">Belum ada barangnya. Coba kata lain, misal: kaos, piyama, celana.</p>');
-  document.getElementById("ajakan").textContent = AJAKAN;
+  app.innerHTML = (kat ? `<div></div><a class="balik" href="#${k}" onclick="kotakCari.value='';tampil()">← ${kat.nama}</a>` : "") +
+    "<h1>" + (kat ? "Cari di " + kat.nama : "Hasil pencarian") + "</h1>" + (hasil.length
+    ? '<div class="grid">' + hasil.map(b => produk(b, kat ? k : b.di[0].split("/")[0])).join("") + "</div>"
+    : '<p class="kosong">Belum ada barangnya. Coba kata lain.</p>');
+  document.getElementById("ajakan").textContent = kat ? kat.ajakan : AJAKAN;
   app.querySelectorAll("img[data-k]").forEach(i => i.onerror = () => i.outerHTML = ikon(i.dataset.k));
 }
 kotakCari.addEventListener("input", cari);
