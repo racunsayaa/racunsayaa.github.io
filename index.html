@@ -57,27 +57,27 @@ footer{margin-top:22px;font-size:14px;color:#d3b9a5}
 <script>
 /* ===== EDIT DI SINI =====
    Tambah barang: copy satu baris, ganti isinya.
-   harga dan foto boleh dikosongin. foto = nama file yang di-upload ke GitHub, atau link gambar.
+   harga dan foto boleh dikosongin. foto = kode foto Shopee, link gambar, atau nama file di GitHub.
    di = "kategori/Subkategori", boleh lebih dari satu. Subkategori baru muncul otomatis.
    Kategori: cewe, cowo, rumah, random.
    favorit: true = tampil di halaman depan. */
 const BARANG = [
-  {nama:"Korek kuping kamera", ket:"Udah aku pakai 1 tahun lebih", harga:"Rp180.000", foto:"", link:"https://s.shopee.co.id/AUwhNbHcX3", di:["random/Perawatan"], favorit:true},
-  {nama:"Kaos oversize 1", harga:"", foto:"", link:"https://s.shopee.co.id/4VfUDz36Js", di:["cowo/Baju"]},
-  {nama:"Kaos oversize 2", harga:"", foto:"", link:"https://s.shopee.co.id/2VuPqgatew", di:["cowo/Baju"]},
-  {nama:"Kaos distro cowo", harga:"", foto:"", link:"https://s.shopee.co.id/70MpCeeMg5", di:["cowo/Baju"]},
-  {nama:"Sweatpants", harga:"", foto:"", link:"https://s.shopee.co.id/qmBrMW2Mj", di:["cowo/Celana"]},
-  {nama:"Celana pendek unisex dingin", harga:"", foto:"", link:"https://s.shopee.co.id/5qArolGTwM", di:["cowo/Celana"]},
-  {nama:"Paket rambut + styling cowo", harga:"", foto:"", link:"https://s.shopee.co.id/1LiSSt9Hfv", di:["cowo/Rambut"]},
-  {nama:"Paket perawatan rambut", harga:"", foto:"", link:"https://s.shopee.co.id/4B2dq2WDZf", di:["cewe/Rambut"]},
-  {nama:"Kipas angin digital", harga:"", foto:"", link:"https://s.shopee.co.id/20y9FF3Oly", di:["rumah/Elektronik"]},
-  {nama:"Gantungan baju estetik", harga:"", foto:"", link:"https://s.shopee.co.id/AAJqysN1UH", di:["rumah/Perlengkapan"]},
-  {nama:"Odol Usmile", harga:"", foto:"", link:"https://s.shopee.co.id/5AvB1lUtYB", di:["rumah/Perlengkapan"]},
-  {nama:"Jas hujan Kangaroo", harga:"", foto:"", link:"https://s.shopee.co.id/7fcVzbehst", di:["random/Hujan & darurat"]},
-  {nama:"Perlengkapan darurat", harga:"", foto:"", link:"https://s.shopee.co.id/7Kzfbbr1Yt", di:["random/Hujan & darurat"]},
-  {nama:"Snack rendah gula 1", harga:"", foto:"", link:"https://s.shopee.co.id/A00QmHPMOH", di:["random/Snack & vitamin"]},
-  {nama:"Snack rendah gula 2", harga:"", foto:"", link:"https://s.shopee.co.id/5frRceGwZU", di:["random/Snack & vitamin"]},
-  {nama:"Vitamin", harga:"", foto:"", link:"https://s.shopee.co.id/gSlfD18Mk", di:["random/Snack & vitamin"]}
+  {nama:"Brexia Korek Kuping Kamera", ket:"Udah aku pakai 1 tahun lebih", harga:"Rp180.000", foto:"id-11134207-7rbkd-mb1x2v4k3g9wa8", link:"https://s.shopee.co.id/AUwhNbHcX3", di:["random/Perawatan"], favorit:true},
+  {nama:"Matthieu Miguel High Collar Oversized Tee", harga:"Rp119.400", foto:"sg-11134201-8259z-mt7s0wpt13bb50", link:"https://s.shopee.co.id/4VfUDz36Js", di:["cowo/Baju"]},
+  {nama:"Onoma Boxy Oversized Tshirt White", ket:"Harga pakai voucher", harga:"Rp223.000", foto:"id-11134207-7ra0s-mcopmxbqpcxkcd", link:"https://s.shopee.co.id/2VuPqgatew", di:["cowo/Baju"]},
+  {nama:"NTZN Kaos Distro Speed Racing", ket:"Harga pakai voucher", harga:"Rp118.950", foto:"id-11134207-81ztk-msggureyrdome0", link:"https://s.shopee.co.id/70MpCeeMg5", di:["cowo/Baju"]},
+  {nama:"Afd Sweatpants Loose Baggy Fleece", harga:"Mulai Rp103.350", foto:"id-11134207-81ztc-mtbr7nthoop58d", link:"https://s.shopee.co.id/qmBrMW2Mj", di:["cowo/Celana"]},
+  {nama:"Nosile Cool Feelin Short Pants", harga:"Mulai Rp47.499", foto:"id-11134207-7rasm-m1pncogauusf2f", link:"https://s.shopee.co.id/5qArolGTwM", di:["cowo/Celana"]},
+  {nama:"Cave Natural Hair Powder 10gr", harga:"Mulai Rp99.000", foto:"id-11134207-81zto-mx48efeem6fn3f", link:"https://s.shopee.co.id/1LiSSt9Hfv", di:["cowo/Rambut"]},
+  {nama:"Moicare Hair Treatment Shampoo", harga:"Rp69.999", foto:"id-11134207-81ztp-mtuctuq2uw3u62", link:"https://s.shopee.co.id/4B2dq2WDZf", di:["cewe/Rambut"]},
+  {nama:"Goojodoq Kipas Turbo Digital", harga:"Mulai Rp89.900", foto:"id-11134207-81ztk-musono6waz2951", link:"https://s.shopee.co.id/20y9FF3Oly", di:["rumah/Elektronik"]},
+  {nama:"Gantungan Baju Berdiri Minimalis", ket:"Harga pakai voucher", harga:"Rp104.000", foto:"id-11134207-81ztl-mrflpso8apl1de", link:"https://s.shopee.co.id/AAJqysN1UH", di:["rumah/Perlengkapan"]},
+  {nama:"Usmile Fresh White Toothpaste 110gr", harga:"Mulai Rp69.900", foto:"id-11134207-81ztm-mwp4w0sgl2iqa8", link:"https://s.shopee.co.id/5AvB1lUtYB", di:["rumah/Perlengkapan"]},
+  {nama:"Jas Hujan Kangaroo", ket:"Harga pakai voucher", harga:"Rp116.272", foto:"id-11134207-81ztk-muxwd12l8phf26", link:"https://s.shopee.co.id/7fcVzbehst", di:["random/Hujan & darurat"]},
+  {nama:"Onepro M07 Senter LED Zoom", ket:"Harga pakai voucher", harga:"Rp83.258", foto:"id-11134207-8224v-mfxlnex3prt45c", link:"https://s.shopee.co.id/7Kzfbbr1Yt", di:["random/Hujan & darurat"]},
+  {nama:"Granolab Exo Granola 500gr", harga:"Rp64.900", foto:"sg-11134201-7rdvd-m0wzzn73bvbb8d", link:"https://s.shopee.co.id/A00QmHPMOH", di:["random/Makanan & vitamin"]},
+  {nama:"Healthy Republic Bumbu Marinasi 3 pcs", ket:"Harga pakai voucher", harga:"Rp116.400", foto:"id-11134207-7rbk5-m9x91hn5m7tpe8", link:"https://s.shopee.co.id/5frRceGwZU", di:["random/Makanan & vitamin"]},
+  {nama:"Blackmores Calcimag Multi", harga:"Rp305.900", foto:"id-11134207-81ztj-mtg61ecfxd6w3c", link:"https://s.shopee.co.id/gSlfD18Mk", di:["random/Makanan & vitamin"]}
 ];
 const KATEGORI = {
   cewe:   {nama:"Barang cewek", ket:"Perawatan rambut", ajakan:"Link affiliate barang cewek pilihan. Awas, niatnya liat-liat, ujungnya checkout."},
@@ -96,6 +96,7 @@ const GAMBAR = {
 };
 const ikon = k => `<svg viewBox="0 0 64 64" aria-hidden="true">${GAMBAR[k]}</svg>`;
 const app = document.getElementById("app");
+BARANG.forEach(b => { if (/^[a-z]{2}-\d+-/.test(b.foto)) b.foto = "https://down-id.img.susercontent.com/file/" + b.foto + "@resize_w450_nl.webp"; });
 const keluar = b => `href="${b.link}" target="_blank" rel="sponsored noopener"`;
 const produk = (b, k) => `<a class="barang ${k}" ${keluar(b)}><span class="foto">${b.foto ? `<img src="${b.foto}" alt="" loading="lazy" data-k="${k}">` : ikon(k)}</span><span class="isi">${b.nama}${b.ket ? `<small>${b.ket}</small>` : ""}${b.harga ? `<b>${b.harga}</b>` : ""}<u>Lihat di Shopee ↗</u></span></a>`;
 
