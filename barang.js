@@ -5,7 +5,8 @@
    di = "kategori/Subkategori", boleh lebih dari satu. Subkategori baru muncul otomatis.
    Kategori: cewe, cowo, rumah, random.
    tag = kata kunci tambahan buat pencarian, boleh dikosongin.
-   favorit: true = tampil di halaman depan. */
+   favorit: true = tampil di halaman depan.
+   sampul di KATEGORI = nama 3 barang yang fotonya jadi kolase di halaman depan. */
 const BARANG = [
   {nama:"Brexia Korek Kuping Kamera", ket:"Udah aku pakai 1 tahun lebih", harga:"Rp180.000", foto:"id-11134207-7rbkd-mb1x2v4k3g9wa8", link:"https://s.shopee.co.id/AUwhNbHcX3", di:["random/Perawatan"], favorit:true},
   {nama:"Matthieu Miguel High Collar Oversized Tee", tag:"kaos oversize", harga:"Rp119.400", foto:"sg-11134201-8259z-mt7s0wpt13bb50", link:"https://s.shopee.co.id/4VfUDz36Js", di:["cowo/Baju"]},
@@ -384,10 +385,10 @@ const BARANG = [
   {nama:"Blackmores Calcimag Multi", harga:"Mulai Rp139.900", foto:"id-11134207-82251-mjy64ide9gxs56", link:"https://s.shopee.co.id/W9LdXCkW2", di:["random/Makanan & vitamin"]}
 ];
 const KATEGORI = {
-  cewe:   {nama:"Barang wanita", ket:"Atasan, dress, celana & lainnya", ajakan:"Link affiliate barang wanita pilihan. Awas, niatnya liat-liat, ujungnya checkout."},
-  rumah:  {nama:"Barang rumah", ket:"Kipas & perlengkapan", ajakan:"Link affiliate barang rumah pilihan. Biar rumah makin nyaman, tinggal checkout."},
-  cowo:   {nama:"Barang pria", ket:"Kaos, celana & styling", ajakan:"Link affiliate barang pria pilihan. Nggak usah pusing milih, tinggal checkout."},
-  random: {nama:"Random & serbaguna", ket:"Camilan, jas hujan & lainnya", ajakan:"Link affiliate barang unik pilihan. Baru kerasa perlunya pas udah punya."}
+  cewe:   {nama:"Barang wanita", ket:"Atasan, dress, celana & lainnya", ajakan:"Link affiliate barang wanita pilihan. Awas, niatnya liat-liat, ujungnya checkout.", sampul:["Dress Mola Babydoll","Hanalisa Piyama One Set Rayon","Midi Dress Livina"]},
+  rumah:  {nama:"Barang rumah", ket:"Kipas & perlengkapan", ajakan:"Link affiliate barang rumah pilihan. Biar rumah makin nyaman, tinggal checkout.", sampul:["Gantungan Baju Berdiri Minimalis","Goojodoq Kipas Turbo Digital","Usmile Fresh White Toothpaste 110gr"]},
+  cowo:   {nama:"Barang pria", ket:"Kaos, celana & styling", ajakan:"Link affiliate barang pria pilihan. Nggak usah pusing milih, tinggal checkout.", sampul:["NTZN Kaos Distro Speed Racing","Matthieu Miguel High Collar Oversized Tee","Afd Sweatpants Loose Baggy Fleece"]},
+  random: {nama:"Random & serbaguna", ket:"Camilan, jas hujan & lainnya", ajakan:"Link affiliate barang unik pilihan. Baru kerasa perlunya pas udah punya.", sampul:["Jas Hujan Kangaroo","Brexia Korek Kuping Kamera","Granolab Exo Granola 500gr"]}
 };
 const AJAKAN = "Link affiliate barang pilihan. Cek harga terbarunya di Shopee, hati-hati keracunan.";
 /* ===== BATAS EDIT ===== */
